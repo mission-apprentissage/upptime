@@ -1,7 +1,7 @@
 url: https://referentiel.apprentissage.beta.gouv.fr/api/v1/healthcheck
 status: up
 code: 200
-responseTime: 1463
-lastUpdated: 2026-11-28T23:05:14.510Z
+responseTime: 1626
+lastUpdated: 2026-11-29T23:05:16.686Z
 startTime: 2021-09-23T12:24:56.000Z
 generator: Upptime <https://github.com/upptime/upptime>
