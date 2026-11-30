@@ -213,19 +213,19 @@
     "url": "https://api.apprentissage.beta.gouv.fr/",
     "icon": "https://avatars3.githubusercontent.com/u/7874148?s=400&v=4",
     "slug": "api-apprentissage-ui",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1660,
-    "timeDay": 2276,
-    "timeWeek": 2161,
-    "timeMonth": 2198,
-    "timeYear": 1759,
+    "uptimeDay": "96.59%",
+    "uptimeWeek": "99.51%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.99%",
+    "time": 1663,
+    "timeDay": 2466,
+    "timeWeek": 2223,
+    "timeMonth": 2212,
+    "timeYear": 1762,
     "dailyMinutesDown": {
-      "2026-11-30": 1
+      "2026-11-30": 49
     }
   },
   {
@@ -233,20 +233,20 @@
     "url": "https://api.apprentissage.beta.gouv.fr/api/healthcheck",
     "icon": "https://avatars3.githubusercontent.com/u/7874148?s=400&v=4",
     "slug": "api-apprentissage-api",
-    "status": "down",
+    "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.95%",
-    "uptimeYear": "100.00%",
+    "uptimeDay": "96.61%",
+    "uptimeWeek": "99.52%",
+    "uptimeMonth": "99.84%",
+    "uptimeYear": "99.99%",
     "time": 305,
-    "timeDay": 489,
-    "timeWeek": 519,
-    "timeMonth": 527,
+    "timeDay": 493,
+    "timeWeek": 516,
+    "timeMonth": 526,
     "timeYear": 347,
     "dailyMinutesDown": {
       "2026-11-16": 20,
-      "2026-11-30": 1
+      "2026-11-30": 49
     }
   }
 ]
