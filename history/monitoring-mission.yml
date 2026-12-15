@@ -1,7 +1,7 @@
 url: https://monitoring.apprentissage.beta.gouv.fr/api/health
 status: up
 code: 200
-responseTime: 559
-lastUpdated: 2026-12-14T23:06:51.892Z
+responseTime: 1403
+lastUpdated: 2026-12-15T23:07:00.072Z
 startTime: 2023-08-03T14:31:42.000Z
 generator: Upptime <https://github.com/upptime/upptime>
