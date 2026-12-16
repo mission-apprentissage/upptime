@@ -1,7 +1,7 @@
 url: https://bal.apprentissage.beta.gouv.fr/api/healthcheck
 status: up
 code: 200
-responseTime: 895
-lastUpdated: 2026-12-15T23:06:56.890Z
+responseTime: 781
+lastUpdated: 2026-12-16T23:04:56.462Z
 startTime: 2023-06-19T09:32:22.000Z
 generator: Upptime <https://github.com/upptime/upptime>
