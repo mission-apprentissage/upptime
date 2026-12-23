@@ -1,7 +1,7 @@
 url: https://api.apprentissage.beta.gouv.fr/api/healthcheck
 status: up
 code: 200
-responseTime: 288
-lastUpdated: 2026-12-22T23:05:21.321Z
+responseTime: 555
+lastUpdated: 2026-12-23T23:05:21.594Z
 startTime: 2024-05-15T09:28:42.754Z
 generator: Upptime <https://github.com/upptime/upptime>
