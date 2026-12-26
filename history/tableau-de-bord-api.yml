@@ -1,7 +1,7 @@
 url: https://cfas.apprentissage.beta.gouv.fr/api/healthcheck
-status: down
-code: 500
-responseTime: 587
-lastUpdated: 2026-12-26T05:03:20.243Z
+status: up
+code: 200
+responseTime: 464
+lastUpdated: 2026-12-26T05:23:27.598Z
 startTime: 2021-01-21T16:29:47.000Z
 generator: Upptime <https://github.com/upptime/upptime>
