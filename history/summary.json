@@ -63,19 +63,20 @@
     "url": "https://cfas.apprentissage.beta.gouv.fr/api/healthcheck",
     "icon": "https://avatars3.githubusercontent.com/u/7874148?s=400&v=4",
     "slug": "tableau-de-bord-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.11%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 381,
-    "timeDay": 483,
-    "timeWeek": 528,
-    "timeMonth": 648,
-    "timeYear": 469,
+    "time": 382,
+    "timeDay": 535,
+    "timeWeek": 535,
+    "timeMonth": 646,
+    "timeYear": 470,
     "dailyMinutesDown": {
-      "2026-08-18": 100
+      "2026-08-18": 100,
+      "2026-12-26": 1
     }
   },
   {
